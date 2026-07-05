@@ -1,0 +1,1 @@
+select * from [pizzahut].[dbo].[order_details];
